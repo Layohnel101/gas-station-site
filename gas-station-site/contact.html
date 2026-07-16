@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Ridgeline Fuel &amp; Go</title>
+<meta name="description" content="Get in touch with Ridgeline Fuel & Go — questions, feedback, or business inquiries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect x="4" y="8" width="18" height="28" rx="2" stroke="#F5A524" stroke-width="2"/>
+        <path d="M22 16h6a4 4 0 0 1 4 4v9a3 3 0 0 1-6 0v-5h-4" stroke="#F5A524" stroke-width="2" stroke-linecap="round"/>
+        <line x1="8" y1="14" x2="18" y2="14" stroke="#F5A524" stroke-width="2"/>
+      </svg>
+      Ridgeline Fuel &amp; Go
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+      <span class="visually-hidden">Toggle navigation menu</span>
+      &#9776;
+    </button>
+    <nav id="primary-nav" class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="promotions.html">Promotions</a>
+      <a href="location.html">Locations &amp; Hours</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a class="nav-cta-mobile" href="tel:+15550100100">Call Us</a>
+    </nav>
+    <a class="nav-cta" href="tel:+15550100100">Call Us</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" style="padding-bottom:2rem;">
+    <div class="container">
+      <span class="eyebrow">Contact</span>
+      <h1 style="max-width:20ch;">Questions, feedback, or a business inquiry?</h1>
+      <p class="hero-lede">Send a message below, or reach a specific location directly from the Locations &amp; Hours page.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="tel:+15550100100">Call (555) 010-0100</a>
+        <a class="btn btn-outline" href="mailto:hello@ridgelinefuelandgo.example">Email Us</a>
+      </div>
+    </div>
+    <div class="canopy-divider on-navy" aria-hidden="true"></div>
+  </section>
+
+  <section aria-labelledby="form-heading">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Send a message</span>
+        <h2 id="form-heading">We read every message</h2>
+      </div>
+
+      <form id="contact-form" novalidate style="max-width:760px;">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="name">Full name <span aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+          </div>
+          <div class="form-field">
+            <label for="email">Email <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+          <div class="form-field">
+            <label for="phone">Phone (optional)</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel">
+          </div>
+          <div class="form-field">
+            <label for="topic">Which location is this about?</label>
+            <select id="topic" name="location">
+              <option value="general">General / not sure</option>
+              <option value="downtown">Downtown</option>
+              <option value="northside">Northside</option>
+              <option value="highway9">Highway 9</option>
+            </select>
+          </div>
+          <div class="form-field full">
+            <label for="message">Message <span aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <span class="field-hint">Fields marked * are required.</span>
+          </div>
+          <div class="form-field full">
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </form>
+      <!--
+        Integration note: this form currently handles submission client-side only
+        as a placeholder. To go live, either:
+        1) Point the <form> at a Formspree/Netlify Forms endpoint, or
+        2) Replace the submit handler in js/main.js with a fetch() call to your
+           own serverless function / CRM webhook.
+      -->
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>Ridgeline Fuel &amp; Go</h4>
+      <p>Honest fuel prices, a genuinely clean store, and a fast car wash — at three locations across Springfield.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="promotions.html">Promotions</a></li>
+        <li><a href="location.html">Locations &amp; Hours</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Locations</h4>
+      <ul>
+        <li><a href="location.html#downtown">Downtown</a></li>
+        <li><a href="location.html#northside">Northside</a></li>
+        <li><a href="location.html#highway9">Highway 9</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+15550100100">(555) 010-0100</a></li>
+        <li><a href="mailto:hello@ridgelinefuelandgo.example">hello@ridgelinefuelandgo.example</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; <span data-year></span> Ridgeline Fuel &amp; Go. Placeholder brand for demonstration.</span>
+    <span><a href="#">Privacy</a> &middot; <a href="#">Accessibility</a></span>
+  </div>
+</footer>
+
+<div class="mobile-cta-bar">
+  <a class="btn btn-primary" href="tel:+15550100100">Call</a>
+  <a class="btn btn-outline" style="color:#F7F5F0;border-color:#F7F5F0" href="location.html">Directions</a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

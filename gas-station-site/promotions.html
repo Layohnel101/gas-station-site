@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promotions | Ridgeline Fuel &amp; Go</title>
+<meta name="description" content="Current deals, loyalty rewards, and seasonal offers at Ridgeline Fuel & Go.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect x="4" y="8" width="18" height="28" rx="2" stroke="#F5A524" stroke-width="2"/>
+        <path d="M22 16h6a4 4 0 0 1 4 4v9a3 3 0 0 1-6 0v-5h-4" stroke="#F5A524" stroke-width="2" stroke-linecap="round"/>
+        <line x1="8" y1="14" x2="18" y2="14" stroke="#F5A524" stroke-width="2"/>
+      </svg>
+      Ridgeline Fuel &amp; Go
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+      <span class="visually-hidden">Toggle navigation menu</span>
+      &#9776;
+    </button>
+    <nav id="primary-nav" class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="promotions.html" aria-current="page">Promotions</a>
+      <a href="location.html">Locations &amp; Hours</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-cta-mobile" href="location.html">Get Directions</a>
+    </nav>
+    <a class="nav-cta" href="location.html">Get Directions</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" style="padding-bottom:2rem;">
+    <div class="container">
+      <span class="eyebrow">Promotions</span>
+      <h1 style="max-width:20ch;">Deals worth the detour.</h1>
+      <p class="hero-lede">Current offers across fuel, store, and car wash — plus how to join Ridgeline Rewards.</p>
+    </div>
+    <div class="canopy-divider on-navy" aria-hidden="true"></div>
+  </section>
+
+  <section aria-labelledby="current-heading">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Live now</span>
+        <h2 id="current-heading">Current promotions</h2>
+      </div>
+      <div class="card-grid">
+        <div class="promo-card">
+          <span class="promo-tag">Loyalty</span>
+          <div class="promo-card-body">
+            <h3>5&cent; off per gallon</h3>
+            <p>Join Ridgeline Rewards (free) and every fill-up automatically saves 5&cent; a gallon, stacked with any running promo.</p>
+          </div>
+        </div>
+        <div class="promo-card">
+          <span class="promo-tag">This week</span>
+          <div class="promo-card-body">
+            <h3>Free coffee with any wash</h3>
+            <p>Buy any car wash package and get a free coffee or fountain drink from the store, no purchase minimum.</p>
+          </div>
+        </div>
+        <div class="promo-card">
+          <span class="promo-tag">Bundle</span>
+          <div class="promo-card-body">
+            <h3>Fill + wash bundle</h3>
+            <p>Fill 15 gallons or more in one visit and take $3 off any car wash package the same day.</p>
+          </div>
+        </div>
+        <div class="promo-card">
+          <span class="promo-tag">Seasonal</span>
+          <div class="promo-card-body">
+            <h3>Back-to-school snack combo</h3>
+            <p>Any hot food item + fountain drink for $4.99, now through the end of the season.</p>
+          </div>
+        </div>
+        <div class="promo-card">
+          <span class="promo-tag">Refer a friend</span>
+          <div class="promo-card-body">
+            <h3>$5 credit, both ways</h3>
+            <p>Refer a friend to Ridgeline Rewards — you both get a $5 store credit once they sign up.</p>
+          </div>
+        </div>
+        <div class="promo-card">
+          <span class="promo-tag">New</span>
+          <div class="promo-card-body">
+            <h3>EV charge, first hour free</h3>
+            <p>First-time EV charging customers at the Highway 9 location get their first hour of charging free.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band-dark" aria-labelledby="signup-heading">
+    <div class="canopy-divider on-cream" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Ridgeline Rewards</span>
+        <h2 id="signup-heading">Get promotions sent to you</h2>
+        <p>Sign up for email or text alerts and never miss a deal. No spam — just fuel prices and offers.</p>
+      </div>
+      <form aria-label="Newsletter signup">
+        <div class="form-grid" style="max-width:640px;">
+          <div class="form-field">
+            <label for="promo-email">Email address</label>
+            <input type="email" id="promo-email" name="email" required autocomplete="email">
+          </div>
+          <div class="form-field">
+            <label for="promo-location">Preferred location</label>
+            <select id="promo-location" name="location">
+              <option value="downtown">Downtown</option>
+              <option value="northside">Northside</option>
+              <option value="highway9">Highway 9</option>
+              <option value="any">No preference</option>
+            </select>
+          </div>
+          <div class="form-field full">
+            <button class="btn btn-primary" type="submit">Sign up for deals</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>Ridgeline Fuel &amp; Go</h4>
+      <p>Honest fuel prices, a genuinely clean store, and a fast car wash — at three locations across Springfield.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="promotions.html">Promotions</a></li>
+        <li><a href="location.html">Locations &amp; Hours</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Locations</h4>
+      <ul>
+        <li><a href="location.html#downtown">Downtown</a></li>
+        <li><a href="location.html#northside">Northside</a></li>
+        <li><a href="location.html#highway9">Highway 9</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+15550100100">(555) 010-0100</a></li>
+        <li><a href="mailto:hello@ridgelinefuelandgo.example">hello@ridgelinefuelandgo.example</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; <span data-year></span> Ridgeline Fuel &amp; Go. Placeholder brand for demonstration.</span>
+    <span><a href="#">Privacy</a> &middot; <a href="#">Accessibility</a></span>
+  </div>
+</footer>
+
+<div class="mobile-cta-bar">
+  <a class="btn btn-primary" href="tel:+15550100100">Call</a>
+  <a class="btn btn-outline" style="color:#F7F5F0;border-color:#F7F5F0" href="location.html">Directions</a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
